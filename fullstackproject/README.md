@@ -1,3 +1,10 @@
+
+NAME : RAJAT SONAR
+SRN : 150097926049
+FULLSTACK MINI PROJECT
+
+
+
 # World Time Converter
 
 A small single-page React app that converts a date and time from your browser's local time zone into London and Pacific time.
